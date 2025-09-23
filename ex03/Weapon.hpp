@@ -6,7 +6,7 @@
 /*   By: sklaokli <sklaokli@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/17 20:29:26 by sklaokli          #+#    #+#             */
-/*   Updated: 2025/09/18 14:20:42 by sklaokli         ###   ########.fr       */
+/*   Updated: 2025/09/23 18:40:08 by sklaokli         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,6 @@ class Weapon
 
 	public:
 
-		Weapon( void );
 		Weapon( const std::string& type );
 		~Weapon( void );
 
